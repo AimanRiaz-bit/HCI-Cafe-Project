@@ -1,56 +1,45 @@
-# Welcome to your Expo app 👋
+# HCI Cafe Project
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+This repository contains the HCI Cafe Project, including a Cafe Mobile Application and Website.
 
-## Get started
+## 1. Mobile Application
 
-1. Install dependencies
+**Technology:** React Native, Expo and TypeScript
 
-   ```bash
-   npm install
-   ```
+### How to Run
 
-2. Start the app
-
-   ```bash
-   npx expo start
-   ```
-
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **src/app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
+1. Download or clone this repository.
+2. Open the `AppFiles` folder.
+3. Open Command Prompt or Terminal in this folder.
+4. Install the required dependencies:
 
 ```bash
-npm run reset-project
+npm install
 ```
 
-This command will move the starter code to the **example** directory and create a blank **src/app** directory where you can start developing.
+5. Start the application:
 
-### Other setup steps
+```bash
+npm run web
+```
 
-- To set up ESLint for linting, run `npx expo lint`, or follow our guide on ["Using ESLint and Prettier"](https://docs.expo.dev/guides/using-eslint/)
-- If you'd like to set up unit testing, follow our guide on ["Unit Testing with Jest"](https://docs.expo.dev/develop/unit-testing/)
-- Learn more about the TypeScript setup in this template in our guide on ["Using TypeScript"](https://docs.expo.dev/guides/typescript/)
+6. Open the browser at:
 
-## Learn more
+`http://localhost:8081`
 
-To learn more about developing your project with Expo, look at the following resources:
+## 2. Cafe Website
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+The website is available through GitHub Pages:
 
-## Join the community
+**Website Link:** https://aimanriaz-bit.github.io/HCI-Cafe-Project/
 
-Join our community of developers creating universal apps.
+Open the link in any web browser to view the website.
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+## Project Contents
+
+- **AppFiles:** Complete mobile application source code.
+- **Website:** Cafe website source files.
+
+## Project Purpose
+
+This project was developed as part of the Human Computer Interaction (HCI) course.
